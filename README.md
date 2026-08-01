@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📏 Pixel-Perfect Screen Ruler
+# ⚡ Pixel-Perfect Screen Ruler
 
 ### Use Pixel-Perfect Screen Ruler free on ToolAdda — quick, accurate, and browser-based.
 
